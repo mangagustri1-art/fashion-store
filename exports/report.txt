@@ -1,0 +1,3 @@
+Nama: Kaos Polos | Harga: 50000 | Stock: 20
+Nama: Baju Kemeja | Harga: 125000 | Stock: 35
+Nama: Baju Polo | Harga: 80000 | Stock: 56

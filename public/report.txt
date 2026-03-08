@@ -1,0 +1,6 @@
+LAPORAN KERANJANG BELANJA
+
+Kaos Polos - 50000
+Baju Polo - 80000
+
+Total: 130000
